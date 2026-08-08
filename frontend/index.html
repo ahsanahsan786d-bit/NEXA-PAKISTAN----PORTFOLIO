@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Ahsan Tanveer — Full-Stack Developer</title>
+<meta name="description" content="Muhammad Ahsan Tanveer is a full-stack developer in Pakistan building fast, resilient web products with AI-assisted workflows. ACT AI certified, 2026.">
+<meta name="author" content="Muhammad Ahsan Tanveer">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ahsantanveer.dev/">
+
+<!-- Favicons -->
+<link rel="icon" type="image/x-icon" href="./assets/icons/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./assets/icons/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="./site.webmanifest">
+<meta name="theme-color" content="#080b0d">
+
+<!-- Content Security Policy — restricts scripts/styles/fonts/images to trusted sources only -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' http://localhost:5000 http://127.0.0.1:5000 https:; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<!-- Open Graph / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahsantanveer.dev/">
+<meta property="og:title" content="Muhammad Ahsan Tanveer — Full-Stack Developer">
+<meta property="og:description" content="Full-stack developer in Pakistan building fast, resilient web products with AI-assisted workflows. ACT AI certified, 2026.">
+<meta property="og:image" content="https://ahsantanveer.dev/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Muhammad Ahsan Tanveer">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Muhammad Ahsan Tanveer — Full-Stack Developer">
+<meta name="twitter:description" content="Full-stack developer in Pakistan building fast, resilient web products with AI-assisted workflows.">
+<meta name="twitter:image" content="https://ahsantanveer.dev/assets/img/og-image.jpg">
+
+<!-- Structured data (schema.org Person) — helps search engines show a rich result -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Muhammad Ahsan Tanveer",
+  "jobTitle": "Full-Stack Developer",
+  "description": "Full-stack developer in Pakistan building fast, resilient web products with AI-assisted workflows.",
+  "url": "https://ahsantanveer.dev/",
+  "image": "https://ahsantanveer.dev/assets/img/avatar.jpg",
+  "email": "mailto:ahsanyoutuber015@gmail.com",
+  "sameAs": ["https://www.linkedin.com/in/ahsan-tanveer-ab4705417"],
+  "address": { "@type": "PostalAddress", "addressLocality": "Bahawalnagar", "addressCountry": "PK" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "The Islamia University of Bahawalpur, Bahawalnagar Campus" },
+  "knowsAbout": ["Web Development", "JavaScript", "Full-Stack Development", "Generative AI", "Agentic AI"],
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "name": "ACT AI — Certificate of Completion (Cycle 1)",
+    "credentialCategory": "certificate",
+    "recognizedBy": { "@type": "Organization", "name": "AI Skillbridge / Prime Minister's Youth Programme" },
+    "url": "https://actai.aiskillbridge.pk/verify",
+    "dateCreated": "2026-07-29"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "SkillBridge AI",
+  "description": "An AI-powered platform helping people bridge skill gaps with AI-assisted tools.",
+  "url": "https://skillbridge-ai-by-ahsan.vercel.app/",
+  "creator": { "@type": "Person", "name": "Muhammad Ahsan Tanveer" }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<noscript>
+  <div style="background:#2FBF9F;color:#04120E;padding:16px;text-align:center;font-family:sans-serif;">
+    This site works best with JavaScript enabled — please turn it on to see live content.
+  </div>
+</noscript>
+
+<div id="loader">
+  <div class="loader-line mono">connecting to api<span class="mono" style="color:var(--gold)">.</span><span class="mono" style="color:var(--teal-bright)">.</span>.</div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<div id="progress"></div>
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<header id="site-header">
+  <div class="wrap">
+    <nav>
+      <a href="#hero" class="logo">AT<span class="blink">_</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about"><span>01</span>about</a></li>
+        <li><a href="#skills"><span>02</span>skills</a></li>
+        <li><a href="#work"><span>03</span>work</a></li>
+        <li><a href="#journey"><span>04</span>journey</a></li>
+        <li><a href="#certs"><span>05</span>certs</a></li>
+        <li><a href="#contact"><span>06</span>contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">◐</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+  <!-- ============ HERO ============ -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-grid"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot-live"></span> <span id="availability-text">AVAILABLE FOR FREELANCE &amp; FULL-TIME WORK</span></div>
+        <h1 class="hero-title">
+          <span class="line" data-field="full_name">Muhammad Ahsan Tanveer</span>
+          <span class="line"><span class="accent" data-field="tagline">builds fast, ships clean.</span></span>
+        </h1>
+        <div class="typed-role mono">
+          <span class="prompt">dev@portfolio:~$</span> <span id="typed"></span><span class="caret"></span>
+        </div>
+        <p class="hero-desc">I build fast, ship clean, and treat every bug as a puzzle worth solving properly — not papering over. End-to-end web development, sharpened with a structured AI toolkit from Pakistan's national ACT AI programme.</p>
+        <div class="hero-cta">
+          <a href="#work" class="btn btn-solid">View my work →</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          <a href="#" id="resume-btn" class="btn btn-ghost" style="display:none" target="_blank" rel="noopener">Download Resume ↓</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><b class="display" data-count="years">0</b><span>Years building</span></div>
+          <div class="hero-stat"><b class="display" data-count="5">0</b><span>AI curriculum tracks</span></div>
+          <div class="hero-stat"><b class="display" data-count="100">0</b><span>% self-driven</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card-wrap">
+        <div class="floating-chip chip-1">🐛 <span>bug: squashed</span></div>
+        <div class="floating-chip chip-2">✅ <span>build: passing</span></div>
+        <div class="glow-ring"></div>
+        <div class="glass-card" id="tilt-card">
+          <div class="avatar-ring"><div class="inner" id="avatar-slot"><span>··</span></div></div>
+          <h3 class="display" data-field="full_name">Muhammad Ahsan Tanveer</h3>
+          <p class="role" data-field="role_title">Full-Stack Developer</p>
+          <div class="status-pill"><span class="dot-live" style="width:6px;height:6px;"></span> API-Connected · Live</div>
+          <div class="mini-tags"><span>Web Dev</span><span>AI Tools</span><span>Debugging</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-cue"><span>scroll</span><div class="line"></div></div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="section-num">01 · About</div>
+          <p class="about-lead">I'm a developer who'd rather <span class="hl">understand the bug</span> than just make it disappear — and who's paired that with a real, structured AI toolkit instead of guesswork.</p>
+        </div>
+        <div class="about-body reveal">
+          <p data-field="bio">Full-stack web developer based in Bahawalnagar, Pakistan, currently pursuing a BS at The Islamia University of Bahawalpur. ACT AI certified (2026) — Pakistan's national AI training programme under the Prime Minister's Youth Programme.</p>
+          <div class="about-facts">
+            <div class="fact"><b data-field="location">Bahawalnagar, Pakistan</b><span>Based in</span></div>
+            <div class="fact"><b>Web Development</b><span>Core focus</span></div>
+            <div class="fact"><b>AI-assisted workflows</b><span>Working style</span></div>
+            <div class="fact"><b>Open to roles</b><span>Status</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" style="background:var(--panel-2)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-num">02 · Skills</div>
+        <h2 class="section-title display">What I build with</h2>
+        <p class="section-sub">A toolkit built by shipping real projects and fixing real bugs — not just following tutorials.</p>
+      </div>
+      <div class="skills-grid" id="skills-grid">
+        <div class="skeleton" style="height:220px;"></div>
+        <div class="skeleton" style="height:220px;"></div>
+        <div class="skeleton" style="height:220px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-num">03 · Selected Work</div>
+        <h2 class="section-title display">Featured projects</h2>
+        <p class="section-sub">Real problems, real builds. Click a card for the full problem → solution → results breakdown.</p>
+      </div>
+      <div class="project-filters" id="project-filters"></div>
+      <div class="projects-grid" id="projects-grid">
+        <div class="skeleton" style="height:340px;"></div>
+        <div class="skeleton" style="height:340px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JOURNEY ============ -->
+  <section id="journey" style="background:var(--panel-2)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-num">04 · Journey</div>
+        <h2 class="section-title display">Experience &amp; education</h2>
+        <p class="section-sub">A steady climb — self-taught fundamentals, formalized with a national AI certification.</p>
+      </div>
+      <div class="timeline reveal" id="timeline">
+        <div class="skeleton" style="height:160px; margin-bottom:20px;"></div>
+        <div class="skeleton" style="height:160px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATES ============ -->
+  <section id="certs">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-num">05 · Certificates</div>
+        <h2 class="section-title display">Verified credentials</h2>
+        <p class="section-sub">Real, verifiable — scan the QR on the certificate or use the code below.</p>
+      </div>
+      <div class="cert-grid reveal" id="cert-grid">
+        <div class="skeleton" style="height:280px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" style="background:var(--panel-2)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="section-num">06 · Contact</div>
+        <h2 class="section-title display">Let's build something</h2>
+        <p class="section-sub">Open to freelance work and full-time roles — I read and respond to every message myself.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="contact-item">
+            <div class="contact-ic">✉</div>
+            <div><b>Email</b><a href="mailto:ahsanyoutuber015@gmail.com" id="contact-email-link">ahsanyoutuber015@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-ic">in</div>
+            <div><b>LinkedIn</b><a href="https://www.linkedin.com/in/ahsan-tanveer-ab4705417" id="contact-linkedin-link" target="_blank" rel="noopener">/in/ahsan-tanveer</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-ic">◆</div>
+            <div><b>Location</b><span class="val" data-field="location">Bahawalnagar, Pakistan</span></div>
+          </div>
+        </div>
+
+        <form class="reveal" id="contact-form">
+          <div class="form-group website-trap" aria-hidden="true">
+            <label for="f-website">Website</label>
+            <input id="f-website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="form-group"><label for="f-name">Name</label><input id="f-name" type="text" required placeholder="Your name" maxlength="120"></div>
+          <div class="form-group"><label for="f-email">Email</label><input id="f-email" type="email" required placeholder="you@email.com" maxlength="254"></div>
+          <div class="form-group"><label for="f-msg">Message</label><textarea id="f-msg" required placeholder="What are you building?" maxlength="4000"></textarea></div>
+          <button type="submit" class="btn btn-solid">Send message →</button>
+          <p class="form-note" id="form-note">// stored in the database + emailed if SMTP is configured.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <div class="footer-prompt"><span class="p1">dev@portfolio</span>:<span class="p2">~</span>$ echo "thanks for scrolling" · © <span id="year"></span></div>
+    <div class="footer-socials">
+      <a href="#contact" aria-label="Contact">✉</a>
+      <a href="./admin/" aria-label="Admin login" title="Admin">⚙</a>
+      <a href="#hero" aria-label="Back to top">↑</a>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top">↑</button>
+
+<div id="cmdk-backdrop">
+  <div id="cmdk" role="dialog" aria-label="Command palette">
+    <input type="text" id="cmdk-input" placeholder="Type a command or section…" autocomplete="off">
+    <ul id="cmdk-list"></ul>
+    <div id="cmdk-hint">↑↓ navigate <span class="kbd">↵</span> select <span class="kbd">esc</span> close</div>
+  </div>
+</div>
+
+<script src="./assets/js/config.js"></script>
+<script src="./assets/js/api.js"></script>
+<script src="./assets/js/main.js"></script>
+</body>
+</html>
